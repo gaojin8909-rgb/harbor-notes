@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: harbor
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: APP_UUID
+        sync: false
+      - key: FEED_TOKEN
+        sync: false
